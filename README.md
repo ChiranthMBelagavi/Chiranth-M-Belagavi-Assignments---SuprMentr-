@@ -1,2 +1,2 @@
-# SuprMentr_AIML_assigments
-hey this is my assignment repo for suprmentr
+# Chiranth_SuprMentr_assigments
+This is my assignment repo for SuprMentr . 
